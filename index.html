@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<!-- 伝票よみとり の入口ページ（2026-11-29 v14.5）
+     アプリ本体（Apps Script）を全画面にはめ込んで表示する。
+     目的：①上に出る「このアプリケーションは…作成されたものです」の帯を出さない ②iPhoneのホーム画面にアイコンを付ける
+     合言葉・鍵などはここには置かない（中身は本体の合言葉で守る） -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>伝票よみとり</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="伝票よみとり">
+<meta name="theme-color" content="#1565c0">
+<style>
+  html, body { margin:0; height:100%; background:#fff; }
+  iframe { position:fixed; inset:0; width:100%; height:100%; border:none; }
+</style>
+</head>
+<body>
+<!-- 本体のURL（Apps Script の公開URL。変わったらここを直す） -->
+<iframe src="https://script.google.com/macros/s/AKfycbxTYcj_fr_4gNYJAWZxOYREioa6UNNRi26MRMziZDZbTvaol2_e6Fsp97Vw4puCMo0Z/exec" allow="camera; clipboard-write"></iframe>
+</body>
+</html>
